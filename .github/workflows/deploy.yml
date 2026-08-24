@@ -1,11 +1,11 @@
-name: Deploy para o Github pages
+name: Deploy para o Github Pages
 
 on:
   push:
     branches: [main]
 
 permissions:
-  content: read
+  contents: read
   pages: write
   id-token: write
 
@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Baixar o código
-        uses: actions/setup@v5
+        uses: actions/checkout@v5  # CORRIGIDO: era setup@v5
       
       - name: Preparar o Node
         uses: actions/setup-node@v5
@@ -53,4 +53,3 @@ jobs:
       - name: Publicar no Github Pages
         id: deployment
         uses: actions/deploy-pages@v4
-        
