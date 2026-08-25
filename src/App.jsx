@@ -15,6 +15,7 @@ function App() {
         </div>
         <div>
           <h1>Sandro Nogueira</h1>
+          <h2>24/08/2026</h2>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
